@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Muni University PMMS</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <!-- LEFT SECTION -->
+        <section class="branding-section">
+
+            <div class="branding-overlay"></div>
+
+            <!-- University Branding -->
+            <div class="university-brand">
+
+                <div class="university-logo">
+                    <i class="fa-solid fa-building-columns"></i>
+                    <span>MUNI UNIVERSITY</span>
+                </div>
+
+                <div class="brand-divider"></div>
+
+                <div class="university-name">
+                    <h2>MUNI<br>UNIVERSITY</h2>
+                    <p>Inspiring Excellence</p>
+                </div>
+
+            </div>
+
+
+            <!-- Main Branding Content -->
+            <div class="branding-content">
+
+                <h1>
+                    Property Maintenance
+                    <span>Management System</span>
+                </h1>
+
+                <p class="branding-description">
+                    Report, track and resolve property maintenance
+                    issues across Muni University with ease.
+                </p>
+
+
+                <!-- Features -->
+                <div class="feature-list">
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-wrench"></i>
+                        </div>
+
+                        <p>Report Maintenance Requests</p>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-chart-column"></i>
+                        </div>
+
+                        <p>Track Progress in Real-Time</p>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+
+                        <p>Ensure a Well-Maintained Campus</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Tagline -->
+            <div class="branding-tagline">
+
+                <h2>Report. Track. Resolve.</h2>
+
+                <div class="tagline-underline"></div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- RIGHT SECTION -->
+        <section class="form-section">
+
+            <div class="login-card">
+
+                <!-- System Logo -->
+                <div class="system-logo">
+
+                    <i class="fa-solid fa-house-chimney"></i>
+                    <i class="fa-solid fa-wrench logo-wrench"></i>
+
+                    <div class="logo-underline"></div>
+
+                </div>
+
+
+                <!-- Heading -->
+                <div class="login-heading">
+
+                    <h1>Welcome Back!</h1>
+
+                    <p>Sign in to access your dashboard</p>
+
+                </div>
+
+
+
+                <!-- Login Form -->
+                <form action="#" method="POST" class="login-form">
+
+                    <!-- Email -->
+                    <div class="input-group">
+
+                        <i class="fa-solid fa-envelope input-icon"></i>
+
+                        <input
+                            type="text"
+                            name="username"
+                            placeholder="Email Address or Username"
+                            autocomplete="username"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="input-group">
+
+                        <i class="fa-solid fa-lock input-icon"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="togglePassword"
+                            aria-label="Show password"
+                        >
+                            <i class="fa-solid fa-eye-slash"></i>
+                        </button>
+
+                    </div>
+
+
+
+                    <!-- Remember Me and Forgot Password -->
+                    <div class="form-options">
+
+                        <label class="remember-me">
+
+                            <input
+                                type="checkbox"
+                                name="remember"
+                            >
+
+                            <span>Remember Me</span>
+
+                        </label>
+
+
+                        <a href="forgot-password.html">
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+
+
+                    <!-- Login Button -->
+                    <button type="submit" class="login-button">
+
+                        <i class="fa-solid fa-right-to-bracket"></i>
+
+                        Login
+
+                    </button>
+
+                </form>
+
+
+
+                <!-- OR Divider -->
+                <div class="divider">
+
+                    <span></span>
+
+                    <p>OR</p>
+
+                    <span></span>
+
+                </div>
+
+
+
+                <!-- Registration -->
+                <div class="register-section">
+
+                    <p>
+                        Don't have an account?
+
+                        <a href="register.html">
+                            Register Here
+                        </a>
+                    </p>
+
+                </div>
+
+
+
+                <!-- Back to Home -->
+                <a href="homePage.html" class="home-button">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Back to Home
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+
+    <!-- Footer -->
+    <footer class="login-footer">
+
+        <div class="footer-left">
+
+            <i class="fa-regular fa-copyright"></i>
+
+            2026 Muni University. All Rights Reserved.
+
+        </div>
+
+
+        <div class="footer-center">
+
+            Property Maintenance Management System
+
+        </div>
+
+
+        <div class="footer-right">
+
+            A Well-Maintained Campus, A Better Muni
+
+        </div>
+
+    </footer>
+
+
+    <!-- Password Visibility -->
+    <script>
+
+        const password = document.getElementById("password");
+
+        const togglePassword = document.getElementById("togglePassword");
+
+        togglePassword.addEventListener("click", function () {
+
+            const isPassword = password.type === "password";
+
+            password.type = isPassword ? "text" : "password";
+
+            this.innerHTML = isPassword
+                ? '<i class="fa-solid fa-eye"></i>'
+                : '<i class="fa-solid fa-eye-slash"></i>';
+
+            this.setAttribute(
+                "aria-label",
+                isPassword ? "Hide password" : "Show password"
+            );
+
+        });
+        
+        
+        </script>
+        <script src="app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Dashboard | Muni University Property Maintenance System</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="user-dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <i class="fa-solid fa-graduation-cap brand-icon"></i>
+            <h2>Muni University</h2>
+            <p>Property Maintenance<br>System</p>
+        </div>
+
+        <nav class="sidebar-navigation">
+
+            <a href="user-dashboard.html" class="nav-link active">
+                <i class="fa-solid fa-table-cells-large"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="my-requests.html" class="nav-link">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <span>My Requests</span>
+            </a>
+
+            <a href="new-request.html" class="nav-link">
+                <i class="fa-solid fa-circle-plus"></i>
+                <span>New Request</span>
+            </a>
+
+            <a href="notifications.html" class="nav-link">
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span>
+                <span class="notification-count">2</span>
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="settings.html" class="nav-link">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+            <a href="logout.html" class="nav-link">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Together<br>for a Better Muni!</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-button" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="topbar-right">
+
+                <a href="notifications.html" class="topbar-notification"
+                   aria-label="Notifications">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="topbar-badge">2</span>
+                </a>
+
+                <div class="user-menu">
+
+                    <div class="user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <span>John Doe</span>
+                    <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- WELCOME BANNER -->
+            <section class="welcome-banner">
+
+                <div class="welcome-text">
+
+                    <h1>Welcome, <span>John Doe!</span></h1>
+
+                    <h2>
+                        Muni University Property Maintenance System
+                    </h2>
+
+                    <div class="welcome-divider"></div>
+
+                    <p>
+                        Report. Track. Resolve. – For a Better Campus Living.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="statistics-grid">
+
+                <div class="stat-card requests-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+
+                    <div class="stat-details">
+                        <h2>3</h2>
+                        <p>My Requests</p>
+                    </div>
+
+                    <a href="my-requests.html" class="stat-link">
+                        View Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="stat-card resolved-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <div class="stat-details">
+                        <h2>1</h2>
+                        <p>Resolved</p>
+                    </div>
+
+                    <a href="my-requests.html?status=resolved" class="stat-link">
+                        View Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="stat-card progress-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div class="stat-details">
+                        <h2>1</h2>
+                        <p>In Progress</p>
+                    </div>
+
+                    <a href="my-requests.html?status=in-progress" class="stat-link">
+                        View Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="stat-card pending-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-exclamation"></i>
+                    </div>
+
+                    <div class="stat-details">
+                        <h2>1</h2>
+                        <p>Pending</p>
+                    </div>
+
+                    <a href="my-requests.html?status=pending" class="stat-link">
+                        View Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUICK ACTIONS -->
+            <section class="quick-actions">
+
+                <h2 class="section-heading">
+                    <i class="fa-solid fa-bolt"></i>
+                    Quick Actions
+                </h2>
+
+                <div class="action-buttons">
+
+                    <a href="new-request.html"
+                       class="action-button primary-action">
+                        <i class="fa-solid fa-wrench"></i>
+                        <span>Report a Problem</span>
+                        <i class="fa-solid fa-chevron-right action-arrow"></i>
+                    </a>
+
+                    <a href="my-requests.html" class="action-button">
+                        <i class="fa-solid fa-list"></i>
+                        <span>View My Requests</span>
+                        <i class="fa-solid fa-chevron-right action-arrow"></i>
+                    </a>
+
+                    <a href="profile.html" class="action-button">
+                        <i class="fa-solid fa-user"></i>
+                        <span>Update Profile</span>
+                        <i class="fa-solid fa-chevron-right action-arrow"></i>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- RECENT REQUESTS AND NOTIFICATIONS -->
+            <section class="dashboard-lower">
+
+                <!-- RECENT REQUESTS -->
+                <div class="recent-requests">
+
+                    <div class="section-title-row">
+
+                        <h2 class="section-heading">
+                            <i class="fa-solid fa-list-alt"></i>
+                            Recent Requests
+                        </h2>
+
+                        <a href="my-requests.html" class="view-all">
+                            View All
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                    <div class="table-container">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Issue Type</th>
+                                    <th>Description</th>
+                                    <th>Status</th>
+                                    <th>Date</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>#MR-001</td>
+
+                                    <td class="issue-type">
+                                        <i class="fa-solid fa-faucet"></i>
+                                        Plumbing
+                                    </td>
+
+                                    <td>Leaking tap in Hall A</td>
+
+                                    <td>
+                                        <span class="status in-progress">
+                                            In Progress
+                                        </span>
+                                    </td>
+
+                                    <td>Apr 26, 2026</td>
+                                </tr>
+
+                                <tr>
+                                    <td>#MR-002</td>
+
+                                    <td class="issue-type electrical">
+                                        <i class="fa-solid fa-bolt"></i>
+                                        Electrical
+                                    </td>
+
+                                    <td>Light not working in Library</td>
+
+                                    <td>
+                                        <span class="status resolved">
+                                            Resolved
+                                        </span>
+                                    </td>
+
+                                    <td>Apr 24, 2026</td>
+                                </tr>
+
+                                <tr>
+                                    <td>#MR-003</td>
+
+                                    <td class="issue-type building">
+                                        <i class="fa-solid fa-house"></i>
+                                        Building
+                                    </td>
+
+                                    <td>Cracked wall in Block B</td>
+
+                                    <td>
+                                        <span class="status pending">
+                                            Pending
+                                        </span>
+                                    </td>
+
+                                    <td>Apr 22, 2026</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- NOTIFICATIONS -->
+                <div class="notifications-panel">
+
+                    <h2 class="section-heading">
+                        <i class="fa-solid fa-bullhorn"></i>
+                        Notifications
+                    </h2>
+
+                    <div class="notification-item">
+
+                        <span class="notification-dot red-dot"></span>
+
+                        <div class="notification-text">
+                            <p>
+                                Your request #MR-001 is being processed.
+                            </p>
+                            <span>2 hours ago</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="notification-item">
+
+                        <span class="notification-dot blue-dot"></span>
+
+                        <div class="notification-text">
+                            <p>
+                                Request #MR-002 has been resolved.
+                            </p>
+                            <span>1 day ago</span>
+                        </div>
+
+                    </div>
+
+                    <a href="notifications.html" class="all-notifications">
+                        View All Notifications
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

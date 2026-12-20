@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEW REQUEST</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <style>
+
+        /* ==========================================
+REPORT A PROBLEM FORM
+========================================== */
+*{
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+}
+
+#sidebar-container {
+    width: 260px;
+    flex-shrink: 0;
+}
+
+#report {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+#maintenanceForm {
+margin-top: 25px;
+max-width: 700px;
+}
+
+/* Form Groups */
+
+.form-group {
+margin-bottom: 20px;
+}
+
+/* Labels */
+
+.form-group label {
+display: block;
+margin-bottom: 8px;
+font-weight: bold;
+color: #333;
+}
+
+/* Input Fields */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+width: 100%;
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 6px;
+font-size: 14px;
+font-family: Arial, sans-serif;
+outline: none;
+}
+
+/* Focus Effect */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+border-color: #123b63;
+box-shadow: 0 0 4px rgba(18, 59, 99, 0.2);
+}
+
+/* Textarea */
+
+.form-group textarea {
+resize: vertical;
+}
+
+/* Submit Button */
+
+.submit-btn {
+background-color: #123b63;
+color: white;
+padding: 12px 25px;
+border: none;
+border-radius: 6px;
+font-size: 15px;
+cursor: pointer;
+}
+
+#report h2 {
+    background-color: #2079c7;
+    height: 9rem;
+    text-align: center;
+    margin: 0;
+    padding-top: 20px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+
+/* Submit Button Hover */
+
+.submit-btn:hover {
+background-color: #1d5688;
+}
+
+/* Responsive Form */
+
+@media (max-width: 480px) {
+
+#maintenanceForm {
+    width: 100%;
+}
+
+}
+         
+    </style>
+</head>
+<body>
+
+    <div id="sidebar-container"></div>
+   <section id="report">
+        <i class="fa-solid fa-house">MUNI</i>
+        <p>UNIVERSITY PROPERTY<br>MAINTENANCESYSTEM</p>   
+        <h2>Report a Maintenance Problem</h2>
+
+        <form id="maintenanceForm">
+
+                       <!-- Full Name -->
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name" required>
+            </div>
+                              <!-- Category -->
+            <div class="form-group">
+                <label for="category">Category</label>
+
+                <select id="category" required>
+                    <option value="">Select category</option>
+                    <option value="Plumbing">Plumbing</option>
+                    <option value="Electrical">Electrical</option>
+                    <option value="Furniture">Furniture</option>
+                    <option value="Structural">Structural</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+                       <!-- Location -->
+            <div class="form-group">
+                <label for="location">Location</label>
+
+                <select id="location" required>
+                    <option value="">Select location</option>
+                    <option value="Hostel A">Hostel A</option>
+                    <option value="Hostel B">Hostel B</option>
+                    <option value="Library">Library</option>
+                    <option value="Lecture Room">Lecture Room</option>
+                    <option value="Administration Block">Administration Block</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+                       <!-- Description -->
+            <div class="form-group">
+                <label for="description">Problem Description</label>
+
+                <textarea id="description" rows="5" placeholder="Describe the maintenance problem..." required></textarea>
+            </div>
+
+                       <!-- Urgency -->
+            <div class="form-group">
+                <label for="urgency">Urgency</label>
+
+                <select id="urgency" required>
+                    <option value="">Select urgency</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+            </div>
+
+                       <!-- Submit Button -->
+            <button type="submit" class="submit-btn">Submit Request</button>
+
+        </form>
+
+   </section>
+
+   <script>
+
+        fetch("sidebar.html")
+              .then(Response => Response.text())
+              .then(data => {
+
+             document.getElementById("sidebar-container").innerHTML = data;
+        });
+       
+
+    </script>
+
+
+</body>
+</html>
